@@ -1,1 +1,1 @@
-# instaapp---for-Mac-only
+# instaapp---for-Mac-only Use this on Mac And I created this on Xcode on macOS Tahoe on OCLP MacBook 2017 12 retina and this is macOS 26.0+ and it works on intel because I don't have Apple silicon Mac I can't test on apple silicon but tested on Intel Mac and it works._:_:_:
